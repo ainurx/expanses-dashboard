@@ -3,23 +3,28 @@ import React from 'react'
 const items = [
     {
         title: 'Food and Drinks',
-        amount: '520.000' 
+        amount: '520.000',
+        progress: 'w-1/4'
     },
     {
         title: 'Shopping',
-        amount: '520.000' 
+        amount: '520.000',
+        progress: 'w-1/5'
     },
     {
         title: 'Housing',
-        amount: '520.000' 
+        amount: '520.000',
+        progress: 'w-1/3'
     },
     {
         title: 'Transportation',
-        amount: '520.000' 
+        amount: '520.000',
+        progress: 'w-1/2'
     },
     {
         title: 'Vehicle',
-        amount: '520.000' 
+        amount: '520.000',
+        progress: 'w-1/5'
     },
 ]
 
@@ -35,7 +40,7 @@ function ExpensesList() {
                     </div>
                     <div className='relative'>
                         <div className='h-2 w-full bg-[#ECEFF5] rounded-[4px]'/>
-                        <div className='h-2 w-1/4 absolute top-0 bg-[#31BA96] rounded-[4px]'/>
+                        <div className={`h-2 ${item.progress} absolute top-0 bg-[#31BA96] rounded-[4px]`}/>
                     </div>
                 </div>
             ))
